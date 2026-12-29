@@ -294,6 +294,7 @@ Cloud costs are among the biggest challenges for organizations running workloads
 - **[Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/)** - Azure cost calculator.
 - **[GCP Pricing Calculator](https://cloud.google.com/products/calculator)** - Google Cloud cost estimation.
 - **[Infracost](https://www.infracost.io)** - Terraform cost estimates in CI/CD.
+- **[SuperCI](https://superci.dev/calculator)** - Compare monthly GitHub Actions costs across hosted runners, AWS Spot and your own machines.
 - **[Terracost](https://github.com/cycloidio/terracost)** - Terraform cost estimation.
 - **[Vantage Calculator](https://www.vantage.sh/calculator)** - Interactive cloud calculator.
 - **[Holori](https://www.holori.com)** - Cloud architecture cost estimation.
