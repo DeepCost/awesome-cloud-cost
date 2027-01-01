@@ -297,6 +297,7 @@ Cloud costs are among the biggest challenges for organizations running workloads
 - **[Terracost](https://github.com/cycloidio/terracost)** - Terraform cost estimation.
 - **[Vantage Calculator](https://www.vantage.sh/calculator)** - Interactive cloud calculator.
 - **[Holori](https://www.holori.com)** - Cloud architecture cost estimation.
+- **[VPS Runway](https://github.com/igorphilippov12/vps-runway)** - Estimates how long prepaid VPS credit lasts across daily charges and scheduled renewals.
 
 ## FinOps Resources
 
